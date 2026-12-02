@@ -5,11 +5,11 @@
 
 Name:		swell-foop
 Version:	50.0
-Release:	3
+Release:	4
 Summary:	GNOME colored tiles puzzle game
 License:	GPLv2+ and GFDL
 Group:		Games/Puzzles
-URL:		https://wiki.gnome.org/Apps/Swell_Foop
+URL:		https://wiki.gnome.org/Apps/Swell%20Foop
 Source0:	https://download.gnome.org/sources/swell-foop/%{url_ver}/swell-foop-%{version}.tar.xz
 BuildRequires:	pkgconfig(gtk4)
 BuildRequires:  pkgconfig(libgnome-games-support-2)
